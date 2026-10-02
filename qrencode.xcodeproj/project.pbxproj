@@ -31,6 +31,7 @@
 		D1B9EB142350C3DD00B98B55 /* 4DPlugin-JSON.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D1B9EB132350C3DD00B98B55 /* 4DPlugin-JSON.cpp */; };
 		D1B9EB162350C3E900B98B55 /* 4DPlugin-JSON.h in Headers */ = {isa = PBXBuildFile; fileRef = D1B9EB152350C3E900B98B55 /* 4DPlugin-JSON.h */; };
 		D1B9EB182350C40E00B98B55 /* libjsoncpp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D1B9EB172350C40E00B98B55 /* libjsoncpp.a */; };
+		7AD06F12F059C84B15157663 /* constants.xlf in CopyFiles */ = {isa = PBXBuildFile; fileRef = D14D10DD1A03A8A5008B3411 /* constants.xlf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -41,6 +42,7 @@
 			dstSubfolderSpec = 7;
 			files = (
 				D134D4AC1A030BA0008D14EF /* manifest.json in CopyFiles */,
+				7AD06F12F059C84B15157663 /* constants.xlf in CopyFiles */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
